@@ -60,10 +60,6 @@ Hãy vào tab **[Issues](../../issues)** → bấm **`New issue`** kèm **ảnh 
 
 ---
 
-## 🙌 Shout-out & Lời cảm ơn
+## 🙌 Lời cảm ơn
 
-Xin gửi lời cảm ơn chân thành tới:
-- **Iris Team** — một trong những team đã tiên phong xây dựng nền tảng bản dịch Việt hoá Wuthering Waves cho cộng đồng *(bản này được tinh chỉnh dựa trên nền bản dịch trước đó của Iris Team)*.
-- **DangHengVH** — đã đóng góp và truyền cảm hứng cho cộng đồng Việt hoá game.
-
-Cảm ơn cộng đồng Wuthering Waves Việt Nam đã ủng hộ và test bản này! 🧡
+Cảm ơn **Iris Team** — bản dịch này được tinh chỉnh dựa trên bản Việt hoá của Iris Team.
